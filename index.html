@@ -3,180 +3,262 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PK Construction | Steel Building Specialists</title>
-<meta name="description" content="PK Construction Sri Lanka - Steel buildings, warehouses, roofing, structural steel and civil construction. Over 20 years of experience.">
-
+<meta name="theme-color" content="#08090b">
+<title>PK Construction | Building Trust, Constructing Future</title>
+<meta name="description" content="PK Construction Sri Lanka – roofing, steel structures, warehouses, commercial and residential construction. Over 20 years of experience.">
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;color:#172338;background:#fff;line-height:1.6}
-header{background:#071b35;color:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
-.logo{font-size:25px;font-weight:900;letter-spacing:1px}
-.logo span{color:#e6a52b}
-nav a{color:white;text-decoration:none;margin-left:22px;font-size:14px}
-nav a:hover{color:#e6a52b}
-.hero{min-height:570px;background:linear-gradient(90deg,rgba(3,18,38,.92),rgba(3,18,38,.45)),url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1800&q=85') center/cover;display:flex;align-items:center;padding:80px 9%;color:white}
-.hero-content{max-width:700px}
-.tag{color:#f0b43c;font-weight:bold;letter-spacing:3px;font-size:13px}
-h1{font-size:55px;line-height:1.15;margin:20px 0}
-.hero p{font-size:18px;color:#e0e6ef;max-width:570px}
-.btn{display:inline-block;background:#e6a52b;color:#071b35;padding:14px 27px;text-decoration:none;font-weight:bold;margin-top:28px;border-radius:3px}
-.btn:hover{background:white}
-section{padding:85px 8%}
-.section-title{text-align:center;margin-bottom:45px}
-.section-title small{color:#d99a22;font-weight:bold;letter-spacing:2px}
-.section-title h2{font-size:34px;color:#071b35;margin-top:10px}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
-.about img{width:100%;height:370px;object-fit:cover;border-radius:5px}
-.about h2{font-size:34px;color:#071b35;margin-bottom:18px}
-.about p{color:#626d7b;margin-bottom:15px}
-.stats{background:#071b35;color:white;display:grid;grid-template-columns:repeat(3,1fr);text-align:center;padding:38px 8%}
-.stat h3{font-size:35px;color:#f0b43c}
-.stat p{font-size:14px}
-.services{background:#f4f6f9}
-.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.service{background:white;padding:30px 25px;border-bottom:3px solid #e6a52b;transition:.3s}
-.service:hover{transform:translateY(-6px);box-shadow:0 10px 30px #0001}
-.service .number{font-size:30px;color:#e6a52b;font-weight:bold}
-.service h3{color:#071b35;margin:12px 0}
-.service p{color:#687383;font-size:14px}
-.projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.project{background:#f4f6f9;overflow:hidden}
-.project img{width:100%;height:230px;object-fit:cover;display:block}
-.project div{padding:20px}
-.project h3{color:#071b35}
-.project p{font-size:14px;color:#687383}
-.experience{background:#0b294b;color:white;text-align:center}
-.experience h2{font-size:35px;margin-bottom:15px}
-.experience p{color:#d6dfeb;max-width:700px;margin:auto}
-.contact{background:#f4f6f9}
-.contact-box{background:#071b35;color:white;padding:45px;text-align:center;border-radius:5px}
-.contact-box h2{font-size:32px;margin-bottom:12px}
-.contact-box p{color:#d6dfeb}
-footer{background:#041225;color:#b8c3d1;padding:30px 8%;text-align:center;font-size:13px}
-footer strong{color:#f0b43c}
-@media(max-width:800px){
-header{flex-direction:column;gap:15px}
-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
-nav a{margin:0}
-h1{font-size:38px}
-.about{grid-template-columns:1fr}
-.service-grid,.projects-grid{grid-template-columns:1fr 1fr}
-.stats{grid-template-columns:1fr;gap:25px}
+:root{--bg:#08090b;--panel:#11151b;--panel2:#171c23;--gold:#d7a63b;--gold2:#f3cf78;--white:#f7f5ef;--muted:#b6b6b2;--line:rgba(215,166,59,.28);--max:1220px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--white);line-height:1.65}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.container{width:min(var(--max),90%);margin:auto}
+.topline{height:3px;background:linear-gradient(90deg,#6e4a10,var(--gold2),#8a6119)}
+header{position:sticky;top:0;z-index:50;background:rgba(7,8,10,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.navwrap{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.brand{display:flex;align-items:center;gap:12px;min-width:220px}
+.brand img{width:64px;height:56px;object-fit:contain}
+.brandtext{font-family:Georgia,serif;font-weight:bold;letter-spacing:1px;font-size:18px;color:var(--gold2);line-height:1.15}
+.brandtext small{display:block;font:9px Arial,sans-serif;color:#ddd;letter-spacing:1.4px;margin-top:5px}
+nav{display:flex;align-items:center;gap:25px}
+nav a{font-size:11px;letter-spacing:1.2px;font-weight:bold;color:#e8e6df;transition:.2s}
+nav a:hover,nav a.active{color:var(--gold2)}
+.navcta{border:1px solid var(--gold);padding:10px 15px;color:var(--gold2);font-size:10px;letter-spacing:1px}
+.menu{display:none;background:none;border:1px solid var(--line);color:white;padding:9px 12px;font-size:20px}
+.hero{min-height:650px;position:relative;display:flex;align-items:center;overflow:hidden;background:
+linear-gradient(90deg,rgba(4,6,9,.97) 0%,rgba(4,6,9,.83) 42%,rgba(4,6,9,.2) 100%),
+url('assets/project-01.jpg') center/cover}
+.hero:after{content:"";position:absolute;inset:15px;border:1px solid rgba(215,166,59,.22);pointer-events:none}
+.hero-content{position:relative;z-index:1;padding:100px 0;max-width:720px}
+.eyebrow{color:var(--gold2);font-size:11px;letter-spacing:3px;font-weight:bold;text-transform:uppercase}
+.hero h1{font-family:Georgia,serif;font-size:clamp(42px,6.2vw,76px);line-height:1.04;letter-spacing:-1.5px;margin:22px 0}
+.hero h1 span{color:var(--gold2)}
+.hero p{max-width:610px;color:#d6d6d1;font-size:17px}
+.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 23px;background:linear-gradient(135deg,var(--gold2),#b78020);color:#111;font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;border:1px solid var(--gold2);transition:.25s}
+.btn:hover{transform:translateY(-3px);filter:brightness(1.08)}
+.btn.outline{background:transparent;color:var(--gold2)}
+.hero-note{display:flex;gap:30px;margin-top:55px;padding-top:23px;border-top:1px solid var(--line);max-width:560px}
+.hero-note strong{display:block;color:var(--gold2);font: bold 25px Georgia,serif}
+.hero-note span{font-size:10px;color:#c6c4bd;letter-spacing:1px;text-transform:uppercase}
+section{padding:92px 0}
+.section-head{text-align:center;max-width:720px;margin:0 auto 48px}
+.section-head .eyebrow{display:block;margin-bottom:10px}
+h2{font: bold clamp(30px,4vw,43px) Georgia,serif;line-height:1.15}
+.section-head p{color:var(--muted);margin-top:15px}
+.goldline{width:65px;height:2px;background:var(--gold);margin:19px auto 0}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about-photo{position:relative;padding:0 0 22px 22px}
+.about-photo:before{content:"";position:absolute;left:0;bottom:0;width:65%;height:70%;border-left:2px solid var(--gold);border-bottom:2px solid var(--gold);z-index:0}
+.about-photo img{position:relative;z-index:1;width:100%;height:430px;object-fit:cover;filter:saturate(.82)}
+.about-copy h2{margin:12px 0 22px}
+.about-copy p{color:var(--muted);margin:0 0 14px}
+.experience-stamp{display:inline-flex;align-items:center;gap:13px;border:1px solid var(--line);padding:13px 18px;margin-top:18px}
+.experience-stamp strong{font: bold 30px Georgia,serif;color:var(--gold2)}
+.experience-stamp span{font-size:10px;letter-spacing:1.3px;color:#ddd;text-transform:uppercase}
+.stats{background:linear-gradient(90deg,#10151c,#080a0e);border-block:1px solid var(--line);padding:32px 0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);text-align:center}
+.stat{padding:8px 18px;border-right:1px solid var(--line)}
+.stat:last-child{border:0}
+.stat strong{display:block;color:var(--gold2);font: bold 31px Georgia,serif}
+.stat span{font-size:10px;letter-spacing:1.4px;text-transform:uppercase;color:#c5c5c0}
+.services-section{background:#0e1218}
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.service{background:linear-gradient(145deg,#171d25,#0d1117);border:1px solid var(--line);padding:27px 25px;min-height:205px;transition:.25s}
+.service:hover{transform:translateY(-5px);border-color:var(--gold)}
+.service-num{color:var(--gold);font: bold 25px Georgia,serif}
+.service h3{font: bold 20px Georgia,serif;margin:12px 0 8px}
+.service p{font-size:13px;color:var(--muted)}
+.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.project-card{background:#11161d;border:1px solid rgba(215,166,59,.2);overflow:hidden;transition:.25s;cursor:pointer}
+.project-card:hover{transform:translateY(-5px);border-color:var(--gold);box-shadow:0 16px 35px #0008}
+.project-card img{width:100%;height:220px;object-fit:cover;transition:.5s}
+.project-card:hover img{transform:scale(1.035)}
+.project-info{padding:20px}
+.project-type{font-size:9px;letter-spacing:1.8px;color:var(--gold2);text-transform:uppercase}
+.project-info h3{font: bold 20px Georgia,serif;margin:7px 0}
+.project-info p{font-size:12px;color:var(--muted)}
+.project-link{display:inline-block;margin-top:14px;color:var(--gold2);font-size:10px;letter-spacing:1px;font-weight:bold;text-transform:uppercase}
+.project-note{text-align:center;color:var(--muted);font-size:12px;margin-top:25px}
+.why{background:linear-gradient(135deg,#101720,#080a0e);border-block:1px solid var(--line)}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.why-item{text-align:center;padding:22px 15px;border:1px solid var(--line)}
+.why-icon{font-size:25px;color:var(--gold2)}
+.why-item h3{font: bold 16px Georgia,serif;margin:12px 0 7px}
+.why-item p{font-size:12px;color:var(--muted)}
+.contact-section{background:#0d1117}
+.contact-panel{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);background:linear-gradient(120deg,#171d25,#090c11)}
+.contact-intro{padding:48px}
+.contact-intro h2{margin:12px 0 16px}
+.contact-intro p{color:var(--muted)}
+.contact-details{padding:42px;border-left:1px solid var(--line);display:grid;gap:19px}
+.contact-row{display:flex;gap:15px;align-items:flex-start}
+.contact-symbol{width:38px;height:38px;display:grid;place-items:center;border:1px solid var(--gold);color:var(--gold2);flex-shrink:0}
+.contact-row small{display:block;color:var(--gold2);font-size:9px;letter-spacing:1.5px;text-transform:uppercase}
+.contact-row strong,.contact-row a{font-size:14px;color:#f4f1e9;overflow-wrap:anywhere}
+footer{background:#050608;border-top:1px solid var(--line);padding:28px 0;color:#999;font-size:11px}
+.footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center}
+.footer-inner strong{color:var(--gold2)}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:100;display:none;align-items:center;justify-content:center;padding:25px}
+.modal.open{display:flex}
+.modal-box{width:min(900px,100%);max-height:90vh;overflow:auto;background:#11161d;border:1px solid var(--gold);position:relative}
+.modal-box img{width:100%;max-height:470px;object-fit:cover}
+.modal-content{padding:25px}
+.modal-content h3{font: bold 27px Georgia,serif;color:var(--gold2)}
+.modal-content p{color:var(--muted);margin-top:8px}
+.modal-close{position:absolute;right:12px;top:12px;background:#08090b;color:white;border:1px solid var(--gold);width:38px;height:38px;font-size:22px;cursor:pointer}
+@media(max-width:900px){nav{gap:13px}.navcta{display:none}.project-grid,.service-grid{grid-template-columns:repeat(2,1fr)}.why-grid{grid-template-columns:repeat(2,1fr)}.about-grid{gap:35px}}
+@media(max-width:680px){
+ .navwrap{min-height:72px}.brand img{width:52px;height:48px}.brandtext{font-size:15px}
+ .menu{display:block}nav{display:none;position:absolute;top:72px;left:0;right:0;background:#090b0f;padding:20px 5%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}
+ nav.open{display:flex}nav a{padding:7px 0}
+ .hero{min-height:620px;background-position:58% center}.hero-content{padding:80px 0}.hero p{font-size:15px}
+ .hero-note{gap:17px}.hero-note strong{font-size:21px}.hero-note span{font-size:8px}
+ section{padding:68px 0}.about-grid,.contact-panel{grid-template-columns:1fr}.about-photo{order:2}.about-photo img{height:300px}
+ .stats-grid{grid-template-columns:repeat(2,1fr);row-gap:20px}.stat:nth-child(2){border:0}
+ .project-grid,.service-grid{grid-template-columns:1fr}.project-card img{height:235px}
+ .why-grid{grid-template-columns:1fr 1fr}.contact-details{border-left:0;border-top:1px solid var(--line);padding:30px}
+ .contact-intro{padding:32px}.footer-inner{flex-direction:column;text-align:center}
 }
-@media(max-width:520px){
-.hero{min-height:500px;padding:60px 7%}
-h1{font-size:34px}
-section{padding:60px 6%}
-.service-grid,.projects-grid{grid-template-columns:1fr}
-.contact-box{padding:30px 18px}
-}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 </style>
 </head>
-
 <body>
-
+<div class="topline"></div>
 <header>
-<div class="logo">PK <span>CONSTRUCTION</span></div>
-<nav>
-<a href="#home">HOME</a>
-<a href="#about">ABOUT</a>
-<a href="#services">SERVICES</a>
-<a href="#projects">PROJECTS</a>
-<a href="#contact">CONTACT</a>
-</nav>
+ <div class="container navwrap">
+  <a class="brand" href="#home" aria-label="PK Construction home">
+   <img src="assets/pk-logo.png" alt="PK Construction logo">
+   <span class="brandtext">PK CONSTRUCTION<small>BUILDING TRUST, CONSTRUCTING FUTURE</small></span>
+  </a>
+  <button class="menu" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <nav id="mainNav">
+   <a href="#home">HOME</a><a href="#about">ABOUT US</a><a href="#services">SERVICES</a><a href="#projects">PROJECTS</a><a href="#contact">CONTACT</a>
+  </nav>
+  <a class="navcta" href="https://wa.me/94766829285">REQUEST A QUOTE ↗</a>
+ </div>
 </header>
 
-<div class="hero" id="home">
-<div class="hero-content">
-<div class="tag">BUILDING THE FUTURE</div>
-<h1>STRONG STRUCTURES.<br>LASTING QUALITY.</h1>
-<p>Professional Steel Building, Warehouse Construction, Roofing and Structural Steel Solutions in Sri Lanka.</p>
-<a class="btn" href="#contact">CONTACT US</a>
-</div>
-</div>
-
-<section id="about">
-<div class="about">
-<div>
-<div class="tag">WHO WE ARE</div>
-<h2>WELCOME TO PK CONSTRUCTION</h2>
-<p>PK Construction is dedicated to providing quality construction solutions with over 20 years of experience.</p>
-<p>We specialize in steel structures, warehouse buildings, roofing systems and a wide range of construction works.</p>
-<p>Our commitment is to deliver reliable workmanship, professional service and lasting quality for every project.</p>
-<a class="btn" href="#services">OUR SERVICES</a>
-</div>
-<img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1000&q=85" alt="Construction project">
-</div>
+<main>
+<section class="hero" id="home">
+ <div class="container hero-content">
+  <div class="eyebrow">ROOFING &amp; STEEL STRUCTURE SPECIALISTS</div>
+  <h1>BUILDING TRUST.<br><span>CONSTRUCTING</span><br>THE FUTURE.</h1>
+  <p>Professional construction solutions in Sri Lanka — from steel structures and warehouses to roofing, commercial and residential projects.</p>
+  <div class="actions"><a class="btn" href="#projects">EXPLORE OUR PROJECTS</a><a class="btn outline" href="#contact">CONTACT OUR TEAM</a></div>
+  <div class="hero-note"><div><strong>20+</strong><span>Years of experience</span></div><div><strong>Quality</strong><span>Workmanship</span></div><div><strong>Trust</strong><span>Built to last</span></div></div>
+ </div>
 </section>
 
-<div class="stats">
-<div class="stat"><h3>20+</h3><p>Years of Experience</p></div>
-<div class="stat"><h3>QUALITY</h3><p>Professional Workmanship</p></div>
-<div class="stat"><h3>TRUST</h3><p>Customer Satisfaction</p></div>
-</div>
+<section id="about">
+ <div class="container about-grid">
+  <div class="about-photo"><img src="assets/project-02.jpg" alt="PK Construction completed building project"></div>
+  <div class="about-copy">
+   <div class="eyebrow">WHO WE ARE</div><h2>ABOUT PK CONSTRUCTION</h2>
+   <p>PK Construction is a trusted Sri Lankan construction company with over 20 years of industry experience, delivering quality construction solutions for residential, commercial, industrial and steel structure projects.</p>
+   <p>We specialize in roofing solutions, steel structure construction, warehouses, commercial buildings, canopies and construction design, fabrication and installation services.</p>
+   <p>Our commitment to quality workmanship, durable materials and timely project completion has earned the trust of clients across Sri Lanka.</p>
+   <div class="experience-stamp"><strong>20+</strong><span>Years of experience<br>Delivering quality, building trust</span></div>
+  </div>
+ </div>
+</section>
 
-<section class="services" id="services">
-<div class="section-title">
-<small>WHAT WE DO</small>
-<h2>OUR SERVICES</h2>
-</div>
-<div class="service-grid">
-<div class="service"><div class="number">01</div><h3>Steel Buildings</h3><p>All types of steel buildings and structural steel works.</p></div>
-<div class="service"><div class="number">02</div><h3>Warehouse Construction</h3><p>Professional warehouse and factory building construction.</p></div>
-<div class="service"><div class="number">03</div><h3>Roofing & Gutters</h3><p>Roof installation, gutter systems and roofing accessories.</p></div>
-<div class="service"><div class="number">04</div><h3>Staircases & Decking</h3><p>Steel staircases, steel decking and related works.</p></div>
-<div class="service"><div class="number">05</div><h3>Solar Structures</h3><p>Strong and reliable solar panel supporting structures.</p></div>
-<div class="service"><div class="number">06</div><h3>Civil Construction</h3><p>House construction, gates, hand railings and civil works.</p></div>
-</div>
+<div class="stats"><div class="container stats-grid">
+ <div class="stat"><strong>20+</strong><span>Years Experience</span></div>
+ <div class="stat"><strong>Quality</strong><span>Workmanship</span></div>
+ <div class="stat"><strong>Expert</strong><span>Engineering Team</span></div>
+ <div class="stat"><strong>On Time</strong><span>Project Completion</span></div>
+</div></div>
+
+<section class="services-section" id="services">
+ <div class="container">
+  <div class="section-head"><span class="eyebrow">WHAT WE DO</span><h2>OUR SERVICES</h2><div class="goldline"></div><p>Complete construction services designed to meet the needs of residential, commercial and industrial clients.</p></div>
+  <div class="service-grid">
+   <article class="service"><div class="service-num">01</div><h3>Residential Construction</h3><p>New house construction, home renovations and house extensions.</p></article>
+   <article class="service"><div class="service-num">02</div><h3>Commercial Construction</h3><p>Office buildings, shops, commercial spaces and industrial buildings.</p></article>
+   <article class="service"><div class="service-num">03</div><h3>Steel Structure Construction</h3><p>Steel frame buildings, industrial steel structures and steel fabrication.</p></article>
+   <article class="service"><div class="service-num">04</div><h3>Warehouse Construction</h3><p>Warehouse design, steel warehouses and factory buildings.</p></article>
+   <article class="service"><div class="service-num">05</div><h3>Roofing Solutions</h3><p>New roof installations, re-roofing, roof repairs and colour roofing sheets.</p></article>
+   <article class="service"><div class="service-num">06</div><h3>Canopies &amp; Car Parks</h3><p>Car park roofing, vehicle shelters and custom canopies.</p></article>
+   <article class="service"><div class="service-num">07</div><h3>Renovation &amp; Remodeling</h3><p>Building renovations, structural improvements and interior or exterior upgrades.</p></article>
+   <article class="service"><div class="service-num">08</div><h3>Design &amp; Build Solutions</h3><p>Planning, design, construction management and turnkey projects.</p></article>
+   <article class="service"><div class="service-num">09</div><h3>Roofing &amp; Steel Installation</h3><p>Roofing sheets, cladding, steel fabrication and installation works.</p></article>
+  </div>
+ </div>
 </section>
 
 <section id="projects">
-<div class="section-title">
-<small>OUR WORK</small>
-<h2>OUR PROJECTS</h2>
-</div>
-<div class="projects-grid">
-<div class="project">
-<img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=85" alt="Steel building">
-<div><h3>Steel Structures</h3><p>Professional structural steel construction.</p></div>
-</div>
-<div class="project">
-<img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=800&q=85" alt="Construction work">
-<div><h3>Construction Works</h3><p>Quality construction and installation services.</p></div>
-</div>
-<div class="project">
-<img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=85" alt="Roofing construction">
-<div><h3>Roofing Projects</h3><p>Roofing and building improvement solutions.</p></div>
-</div>
-</div>
+ <div class="container">
+  <div class="section-head"><span class="eyebrow">OUR WORK</span><h2>COMPLETED PROJECTS</h2><div class="goldline"></div><p>A selection of projects featured in our company portfolio. Select a project to view its photograph.</p></div>
+  <div class="project-grid" id="projectGrid"></div>
+  <p class="project-note">Project information and photographs are presented from the supplied P.K. Construction company profile.</p>
+ </div>
 </section>
 
-<div class="experience">
-<section>
-<h2>BUILD WITH CONFIDENCE</h2>
-<p>With over 20 years of experience, PK Construction is committed to quality, strength and customer satisfaction.</p>
-<a class="btn" href="#contact">GET IN TOUCH</a>
-</section>
-</div>
-
-<section class="contact" id="contact">
-<div class="section-title">
-<small>LET'S WORK TOGETHER</small>
-<h2>CONTACT PK CONSTRUCTION</h2>
-</div>
-<div class="contact-box">
-<h2>Have a Project in Mind?</h2>
-<p>Contact us today to discuss your construction requirements.</p>
-<p style="margin-top:20px">Phone: 076 682 9285</p>
-<a class="btn" href="https://wa.me/94766829285">CONTACT ON WHATSAPP</a>
-</div>
+<section class="why">
+ <div class="container">
+  <div class="section-head"><span class="eyebrow">THE PK ADVANTAGE</span><h2>WHY CHOOSE US?</h2><div class="goldline"></div></div>
+  <div class="why-grid">
+   <div class="why-item"><div class="why-icon">✦</div><h3>20+ Years Experience</h3><p>Decades of experience you can rely on.</p></div>
+   <div class="why-item"><div class="why-icon">⌂</div><h3>Quality Workmanship</h3><p>Careful attention to quality and detail.</p></div>
+   <div class="why-item"><div class="why-icon">⚙</div><h3>Expert Team</h3><p>Skilled professionals committed to excellence.</p></div>
+   <div class="why-item"><div class="why-icon">◷</div><h3>On-Time Completion</h3><p>Delivering projects within the agreed timeframe.</p></div>
+  </div>
+ </div>
 </section>
 
-<footer>
-<p>© 2026 <strong>PK CONSTRUCTION</strong>. All Rights Reserved.</p>
-<p>Steel Buildings | Warehouses | Roofing | Structural Steel Works</p>
-</footer>
+<section id="contact" class="contact-section">
+ <div class="container">
+  <div class="contact-panel">
+   <div class="contact-intro"><div class="eyebrow">LET'S BUILD TOGETHER</div><h2>HAVE A PROJECT IN MIND?</h2><p>Talk to our team about your construction requirements. We look forward to helping you bring your project to life with quality and trust.</p><div class="actions"><a class="btn" href="https://wa.me/94766829285">CHAT ON WHATSAPP</a></div></div>
+   <div class="contact-details">
+    <div class="contact-row"><div class="contact-symbol">☎</div><div><small>Call / WhatsApp</small><strong><a href="tel:+94766829285">076 682 9285</a><br><a href="tel:+94723571859">072 357 1859</a></strong></div></div>
+    <div class="contact-row"><div class="contact-symbol">✉</div><div><small>Email</small><strong><a href="mailto:pkconstructionspvt4@gmail.com">pkconstructionspvt4@gmail.com</a></strong></div></div>
+    <div class="contact-row"><div class="contact-symbol">⌖</div><div><small>Address</small><strong>10/240/1, Akuraliya,<br>Aluthgama, Bogamuwa,<br>Yakkala, Sri Lanka.</strong></div></div>
+    <div class="contact-row"><div class="contact-symbol">f</div><div><small>Social Media</small><strong>PK.Constructions</strong></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
 
+<footer><div class="container footer-inner"><div>© 2026 <strong>PK CONSTRUCTION</strong>. All Rights Reserved.</div><div>BUILDING TRUST, CONSTRUCTING FUTURE.</div></div></footer>
+
+<div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-label="Project photograph">
+ <div class="modal-box"><button class="modal-close" id="modalClose" aria-label="Close">×</button><img id="modalImage" src="" alt=""><div class="modal-content"><h3 id="modalTitle"></h3><p id="modalDesc"></p></div></div>
+</div>
+
+<script>
+const projects = [
+ {name:"Ackzorne Lanka Pvt Ltd",type:"Factory Building",year:"2014",location:"Kalagedihena",area:"46,000 Sq.ft",desc:"Design, supply and construction of a factory building with steel structure and sandwich panels.",image:"assets/project-01.jpg"},
+ {name:"G S Auto Spares Pvt Ltd",type:"Warehouse Building",year:"2020",location:"Mahara",area:"11,900 Sq.ft",desc:"Design, supply and construction of a warehouse building.",image:"assets/project-02.jpg"},
+ {name:"Piotex Gloves Pvt Ltd",type:"Warehouse Building",year:"2023",location:"Katana",area:"11,200 Sq.ft",desc:"Steel structure with concrete and block walls, including warehouse construction.",image:"assets/project-03.jpg"},
+ {name:"MAC Timber Stores",type:"Stores Building",year:"2025",location:"Yakkala",area:"10,400 Sq.ft",desc:"Design, supply and construction of stores building with steel structure and cladding sheets.",image:"assets/project-04.jpg"},
+ {name:"Alli Company Pvt Ltd",type:"Re-Roofing Building",year:"2015–2025",location:"Pasyala",area:"10,000+ Sq.ft",desc:"Re-roofing with high-quality roofing sheets and accessories.",image:"assets/project-05.jpg"},
+ {name:"Re-Roofing Project",type:"Roofing Project",year:"2015–2025",location:"Sri Lanka",area:"10,000+ Sq.ft",desc:"Removal of old roof sheets and supply and installation of new roof sheets with accessories and finishes.",image:"assets/project-06.jpg"},
+ {name:"Alli Company Pvt Ltd",type:"Warehouse",year:"2017",location:"Pasyala",area:"7,000 Sq.ft",desc:"Design, supply and construction of a warehouse building.",image:"assets/project-07.jpg"},
+ {name:"G.S. Auto Spares Pvt Ltd",type:"Office Commercial Building",year:"2022",location:"Mahara",area:"5,400 Sq.ft",desc:"Design, supply and construction of an office commercial building.",image:"assets/project-08.jpg"},
+ {name:"Company Premises",type:"Roof Project",year:"Not specified",location:"Colombo, Sri Lanka",area:"5,000+ Sq.ft",desc:"Design, supply and installation of a roofing structure with high-quality roofing sheets and accessories.",image:"assets/project-09.jpg"},
+ {name:"Intage Private Cabana",type:"Cabana Project",year:"2024",location:"Yakkala",area:"4,000+ Sq.ft",desc:"Design, supply and construction of cabana cottages with landscaping, walkways, pools and finishes.",image:"assets/project-10.jpg"},
+ {name:"Mathugama Warehouse",type:"Warehouse Building",year:"2022",location:"Mathugama",area:"3,800 Sq.ft",desc:"Steel structure with block walls, including warehouse construction.",image:"assets/project-11.jpg"},
+ {name:"Steel Mart Pvt Ltd",type:"Warehouse Building",year:"Not specified",location:"Mathugama",area:"2,500 Sq.ft",desc:"Design, supply and construction of a warehouse with steel cladding.",image:"assets/project-12.jpg"}
+];
+const grid=document.getElementById('projectGrid');
+projects.forEach((p)=>{
+ const card=document.createElement('article');card.className='project-card';card.tabIndex=0;card.setAttribute('role','button');card.setAttribute('aria-label','View '+p.name);
+ card.innerHTML=`<img src="${p.image}" alt="${p.name} project photograph" loading="lazy"><div class="project-info"><div class="project-type">${p.type}</div><h3>${p.name}</h3><p>${p.location} · ${p.year}</p><span class="project-link">VIEW PROJECT DETAILS ↗</span></div>`;
+ const open=()=>showProject(p);card.addEventListener('click',open);card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});grid.appendChild(card);
+});
+const modal=document.getElementById('projectModal');
+function showProject(p){document.getElementById('modalImage').src=p.image;document.getElementById('modalImage').alt=p.name;document.getElementById('modalTitle').textContent=p.name;document.getElementById('modalDesc').textContent=`${p.type} | Location: ${p.location} | Completion: ${p.year} | Total area: ${p.area}. ${p.desc}`;modal.classList.add('open');document.body.style.overflow='hidden';}
+function closeProject(){modal.classList.remove('open');document.body.style.overflow='';}
+document.getElementById('modalClose').addEventListener('click',closeProject);
+modal.addEventListener('click',e=>{if(e.target===modal)closeProject();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeProject();});
+const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('mainNav');
+menuBtn.addEventListener('click',()=>{const opened=nav.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(opened));});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}));
+</script>
 </body>
 </html>
