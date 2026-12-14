@@ -1,0 +1,9 @@
+PK CONSTRUCTION WEBSITE – UPLOAD INSTRUCTIONS
+
+1. Extract this ZIP file on your computer.
+2. Open your GitHub repository: PKCONSTRUCTIONS.
+3. Upload/replace index.html AND the complete assets folder to the repository root (same level).
+4. Commit the changes. Wait a few minutes, then refresh your GitHub Pages website.
+
+IMPORTANT: Do not upload only the ZIP file. Extract it first, then upload index.html and the assets folder.
+The project cards already include project images. The project details also include the photographs supplied for this website.
