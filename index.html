@@ -71,6 +71,13 @@ footer{padding:35px 0;background:#050608;text-align:center;color:#aaa;border-top
  section{padding:60px 0}
  .heading h2{font-size:28px}
 }
+
+.review-approved{max-width:900px;margin:0 auto 28px;padding:18px 22px;border:1px solid rgba(215,166,59,.28);background:#11151b;color:#b6b6b2;text-align:center}
+.map-panel{margin:45px auto 0;max-width:1000px;padding:28px;border:1px solid rgba(215,166,59,.28);background:#11151b}
+.map-frame{overflow:hidden;border:1px solid rgba(215,166,59,.35)}
+.map-frame iframe{display:block;max-width:100%}
+@media(max-width:600px){.map-panel{padding:14px}.map-frame iframe{height:300px}}
+
 </style>
 </head>
 <body>
@@ -147,7 +154,8 @@ footer{padding:35px 0;background:#050608;text-align:center;color:#aaa;border-top
 
 <section id="reviews" style="background:#0d1014">
 <div class="container">
-<div class="heading"><small>CLIENT FEEDBACK</small><h2>CLIENT REVIEWS</h2><p>Share your experience with PK Construction.</p></div>
+<div class="heading"><small>CLIENT FEEDBACK</small><h2>CLIENT REVIEWS</h2><p>Share your experience with PK Construction. Reviews are sent to our team for approval before publication.</p></div>
+<div id="approvedReviews" class="review-approved"><p>No approved customer reviews have been published yet.</p></div>
 <div class="review">
 <input id="reviewName" placeholder="Your Name">
 <select id="reviewStars" style="width:100%;padding:13px;background:#090b0e;color:white;margin:8px 0">
@@ -158,7 +166,8 @@ footer{padding:35px 0;background:#050608;text-align:center;color:#aaa;border-top
 <option value="1">★ - Poor</option>
 </select>
 <textarea id="reviewText" placeholder="Write your review"></textarea>
-<button class="btn" onclick="sendReview()">SUBMIT REVIEW VIA WHATSAPP</button>
+<button class="btn" onclick="sendReview()">SUBMIT REVIEW FOR APPROVAL</button>
+<p class="upload-note">Your review will be sent to PK Construction via WhatsApp. It will not appear publicly until the company approves and publishes it.</p>
 </div>
 </div>
 </section>
@@ -171,6 +180,11 @@ footer{padding:35px 0;background:#050608;text-align:center;color:#aaa;border-top
 <p>For project inquiries and quotations, contact our team.</p>
 <p style="margin:12px 0">Telephone / WhatsApp: <b>076 682 9285</b></p>
 <a class="btn" href="https://wa.me/94766829285" target="_blank">CONTACT VIA WHATSAPP</a>
+</div>
+<div class="map-panel">
+ <div class="heading"><small>FIND OUR LOCATION</small><h2>VISIT PK CONSTRUCTION</h2><p>Find our location on Google Maps and get directions.</p></div>
+ <div class="map-frame"><iframe title="PK Construction location on Google Maps" src="https://maps.app.goo.gl/a6deEqZaJTDnV4uE7?g_st=iw" width="100%" height="380" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+ <div style="text-align:center;margin-top:22px"><a class="btn" href="https://maps.app.goo.gl/a6deEqZaJTDnV4uE7?g_st=iw" target="_blank" rel="noopener">GET DIRECTIONS ON GOOGLE MAPS</a></div>
 </div>
 </div>
 </section>
